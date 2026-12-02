@@ -1,0 +1,18 @@
+{
+  "issuedAt": "2026-12-02T21:34:33.295Z",
+  "date": "2026-12-03",
+  "sunrise": "2026-12-03T04:41:00Z",
+  "window": {
+    "start": "2026-12-03T04:11:00.000Z",
+    "end": "2026-12-03T06:41:00.000Z"
+  },
+  "maxWind": 4.8,
+  "maxGust": 16.6,
+  "minVisibility": 1540,
+  "precipitation": 0.2,
+  "codes": [
+    71,
+    3
+  ],
+  "rating": "poor"
+}
