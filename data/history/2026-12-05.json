@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-05",
+  "states": [
+    {
+      "firstSeenAt": "2026-12-05T07:29:05.440Z",
+      "sectors": [
+        {
+          "id": "A",
+          "flag": "green",
+          "code": 1,
+          "title": "SECTOR A AVAILABLE",
+          "message": "Meteorological conditions have been considered suitable for flight for the set margin of time..",
+          "updatedAt": "2026-12-05T05:40:00Z",
+          "window": {
+            "date": "2026-12-05",
+            "start": "2026-12-05T05:45:00Z",
+            "end": "2026-12-05T08:00:00Z"
+          },
+          "raw": {
+            "updatedAt": "05.12.2026 - 05:40",
+            "window": "05.12.2026 - 05:45 - 08:00"
+          }
+        },
+        {
+          "id": "B",
+          "flag": "green",
+          "code": 1,
+          "title": "SECTOR B AVAILABLE",
+          "message": "Meteorological conditions have been considered suitable for flight for the set margin of time..",
+          "updatedAt": "2026-12-05T05:40:00Z",
+          "window": {
+            "date": "2026-12-05",
+            "start": "2026-12-05T05:45:00Z",
+            "end": "2026-12-05T08:00:00Z"
+          },
+          "raw": {
+            "updatedAt": "05.12.2026 - 05:40",
+            "window": "05.12.2026 - 05:45 - 08:00"
+          }
+        },
+        {
+          "id": "C",
+          "flag": "green",
+          "code": 1,
+          "title": "SECTOR C AVAILABLE",
+          "message": "Meteorological conditions have been considered suitable for flight for the set margin of time..",
+          "updatedAt": "2026-12-05T05:40:00Z",
+          "window": {
+            "date": "2026-12-05",
+            "start": "2026-12-05T05:45:00Z",
+            "end": "2026-12-05T08:00:00Z"
+          },
+          "raw": {
+            "updatedAt": "05.12.2026 - 05:40",
+            "window": "05.12.2026 - 05:45 - 08:00"
+          }
+        }
+      ],
+      "secondary": [
+        {
+          "id": "2",
+          "flag": "green",
+          "title": "2.AREA",
+          "message": "Meteorological conditions have been considered 2.BÖLGE is suitable For secondary flights. Departure suitability requests can. be received within the specified time range.",
+          "updatedAt": "2026-12-05T05:40:00Z",
+          "window": {
+            "date": "2026-12-05",
+            "start": "2026-12-05T05:45:00Z",
+            "end": "2026-12-05T08:00:00Z"
+          },
+          "raw": {
+            "updatedAt": "05.12.2026 - 05:40",
+            "window": "05.12.2026 - 05:45 - 08:00"
+          }
+        },
+        {
+          "id": "3",
+          "flag": "green",
+          "title": "3.AREA",
+          "message": "Meteorological conditions have been considered 3.BÖLGE is suitable For secondary flights. Departure suitability requests can. be received within the specified time range.",
+          "updatedAt": "2026-12-05T05:40:00Z",
+          "window": {
+            "date": "2026-12-05",
+            "start": "2026-12-05T05:45:00Z",
+            "end": "2026-12-05T08:00:00Z"
+          },
+          "raw": {
+            "updatedAt": "05.12.2026 - 05:40",
+            "window": "05.12.2026 - 05:45 - 08:00"
+          }
+        },
+        {
+          "id": "4",
+          "flag": "green",
+          "title": "4.AREA",
+          "message": "Meteorological conditions have been considered 4.BÖLGE is suitable For secondary flights. Departure suitability requests can. be received within the specified time range.",
+          "updatedAt": "2026-12-05T05:40:00Z",
+          "window": {
+            "date": "2026-12-05",
+            "start": "2026-12-05T05:45:00Z",
+            "end": "2026-12-05T08:00:00Z"
+          },
+          "raw": {
+            "updatedAt": "05.12.2026 - 05:40",
+            "window": "05.12.2026 - 05:45 - 08:00"
+          }
+        },
+        {
+          "id": "5",
+          "flag": "green",
+          "title": "5.AREA",
+          "message": "Meteorological conditions have been considered 5.BÖLGE is suitable For secondary flights. Departure suitability requests can. be received within the specified time range.",
+          "updatedAt": "2026-12-05T05:40:00Z",
+          "window": {
+            "date": "2026-12-05",
+            "start": "2026-12-05T05:45:00Z",
+            "end": "2026-12-05T08:00:00Z"
+          },
+          "raw": {
+            "updatedAt": "05.12.2026 - 05:40",
+            "window": "05.12.2026 - 05:45 - 08:00"
+          }
+        }
+      ]
+    }
+  ]
+}
