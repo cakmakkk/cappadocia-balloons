@@ -1,0 +1,18 @@
+{
+  "issuedAt": "2026-12-25T21:15:30.092Z",
+  "date": "2026-12-26",
+  "sunrise": "2026-12-26T04:57:00Z",
+  "window": {
+    "start": "2026-12-26T04:27:00.000Z",
+    "end": "2026-12-26T06:57:00.000Z"
+  },
+  "maxWind": 6.8,
+  "maxGust": 20.5,
+  "minVisibility": 39940,
+  "precipitation": 0,
+  "codes": [
+    3,
+    2
+  ],
+  "rating": "borderline"
+}
