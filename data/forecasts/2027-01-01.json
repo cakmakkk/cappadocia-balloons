@@ -1,0 +1,17 @@
+{
+  "issuedAt": "2026-12-31T22:37:00.045Z",
+  "date": "2027-01-01",
+  "sunrise": "2027-01-01T04:58:00Z",
+  "window": {
+    "start": "2027-01-01T04:28:00.000Z",
+    "end": "2027-01-01T06:58:00.000Z"
+  },
+  "maxWind": 5,
+  "maxGust": 13,
+  "minVisibility": 9840,
+  "precipitation": 0,
+  "codes": [
+    0
+  ],
+  "rating": "good"
+}
